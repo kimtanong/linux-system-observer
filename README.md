@@ -4,6 +4,17 @@
 
 A read-only Linux resource snapshot tool with threshold evaluation and machine-readable JSON output. No root privileges or third-party packages required.
 
+## Install from source
+
+On Linux, in a cloned repository and preferably in a virtual environment:
+
+```sh
+python -m pip install .
+linux-system-observe --path / --interval 1 --warn 85
+```
+
+Download versioned distributions from [GitHub Releases](https://github.com/kimtanong/linux-system-observer/releases) once the package release workflow succeeds. PyPI authorization and publication are pending.
+
 ## Usage
 
 Python 3.9+ on Linux.
@@ -18,6 +29,10 @@ CPU activity uses the difference between two aggregate /proc/stat samples, exclu
 The warning threshold applies to all three rounded percentages; unavailable measurements are unknown, not zero. Exit status 0 = OK, 1 = threshold reached, 2 = unknown or invalid input. Designed for local diagnostic use and integration into custom scripts. No persistent service, telemetry upload or automatic remediation.
 
 Six unit tests and a live snapshot passed in a Linux environment.
+
+## Tutorial
+
+[Reading Linux resource usage without root privileges](docs/linux-resource-measurements.md)
 
 ## Contribute
 

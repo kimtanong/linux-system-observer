@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linux-system-observer"
+dynamic = ["version"]
+description = "Read-only Linux CPU, memory and filesystem snapshots with JSON reports."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+maintainers = [{name = "Kim Angelo Tanong"}]
+keywords = ["linux", "monitoring", "diagnostics", "system"]
+classifiers = ["Development Status :: 3 - Alpha", "Operating System :: POSIX :: Linux", "Programming Language :: Python :: 3", "Topic :: System :: Monitoring"]
+
+[project.urls]
+Homepage = "https://github.com/kimtanong/linux-system-observer"
+Issues = "https://github.com/kimtanong/linux-system-observer/issues"
+
+[project.scripts]
+linux-system-observe = "linux_system_observer.core:main"
+
+[tool.setuptools]
+packages = ["linux_system_observer"]
+
+[tool.setuptools.dynamic]
+version = {file = ["VERSION"]}
