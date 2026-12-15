@@ -4,6 +4,14 @@
 
 A read-only Linux resource snapshot tool with threshold evaluation and machine-readable JSON output. No root privileges or third-party packages required.
 
+## Install from PyPI
+
+```sh
+python -m pip install linux-system-observer
+```
+
+[Public PyPI distribution](https://pypi.org/project/linux-system-observer/) · Initial published version: 0.2.0.
+
 ## Install from source
 
 On Linux, in a cloned repository and preferably in a virtual environment:
@@ -13,7 +21,7 @@ python -m pip install .
 linux-system-observe --path / --interval 1 --warn 85
 ```
 
-Download versioned distributions from [GitHub Releases](https://github.com/kimtanong/linux-system-observer/releases) once the package release workflow succeeds. PyPI authorization and publication are pending.
+Download versioned distributions from [GitHub Releases](https://github.com/kimtanong/linux-system-observer/releases).
 
 ## Usage
 
