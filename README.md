@@ -1,5 +1,7 @@
 # Linux System Observer
 
+[![Tests](https://github.com/kimtanong/linux-system-observer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/linux-system-observer/actions/workflows/tests.yml)
+
 A read-only Linux resource snapshot tool with threshold evaluation and machine-readable JSON output. No root privileges or third-party packages required.
 
 ## Usage
