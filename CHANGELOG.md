@@ -1,3 +1,11 @@
+# v0.2.1 — Memory counter validation
+
+- Report malformed, duplicate or incorrectly scaled Linux memory counters as unknown rather than aborting or reporting a misleading value.
+- Add regression coverage for six invalid memory-counter scenarios.
+- Refresh installation documentation for the published PyPI distribution.
+
+---
+
 # v0.2.0 — Installable package preview
 
 - Installable command-line utility and importable snapshot functions.
