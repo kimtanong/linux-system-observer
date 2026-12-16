@@ -1,5 +1,7 @@
 # Linux System Observer
 
+[![PyPI version](https://img.shields.io/pypi/v/linux-system-observer)](https://pypi.org/project/linux-system-observer/) [![Package checks](https://github.com/kimtanong/linux-system-observer/actions/workflows/package.yml/badge.svg?branch=main)](https://github.com/kimtanong/linux-system-observer/actions/workflows/package.yml)
+
 [![Tests](https://github.com/kimtanong/linux-system-observer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/linux-system-observer/actions/workflows/tests.yml)
 
 A read-only Linux resource snapshot tool with threshold evaluation and machine-readable JSON output. No root privileges or third-party packages required.
@@ -11,6 +13,16 @@ python -m pip install linux-system-observer
 ```
 
 [Public PyPI distribution](https://pypi.org/project/linux-system-observer/) · Initial published version: 0.2.0.
+
+## Try it in a minute
+
+On Linux, run a local snapshot without root privileges:
+
+```sh
+linux-system-observe --path / --interval 1 --warn 85
+```
+
+Exit code 1 indicates a threshold was reached; it does not mean the tool failed. See the measurement limitations below.
 
 ## Install from source
 
