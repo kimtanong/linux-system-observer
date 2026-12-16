@@ -48,7 +48,7 @@ CPU activity uses the difference between two aggregate /proc/stat samples, exclu
 
 The warning threshold applies to all three rounded percentages; unavailable measurements are unknown, not zero. Exit status 0 = OK, 1 = threshold reached, 2 = unknown or invalid input. Designed for local diagnostic use and integration into custom scripts. No persistent service, telemetry upload or automatic remediation.
 
-Six unit tests and a live snapshot passed in a Linux environment.
+Malformed, duplicate, incorrectly scaled or out-of-range memory counters are reported as unknown, without discarding otherwise available CPU and disk measurements. See the live CI badges for test and package verification results.
 
 ## Tutorial
 
