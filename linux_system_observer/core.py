@@ -26,7 +26,13 @@ def memory_percent(text):
     for line in text.splitlines():
         key, sep, value = line.partition(':')
         if sep and key in ('MemTotal', 'MemAvailable'):
-            values[key] = int(value.split()[0])
+            fields = value.split()
+            if key in values or len(fields) != 2 or fields[1] != 'kB':
+                return None
+            try:
+                values[key] = int(fields[0])
+            except ValueError:
+                return None
     total, free = values.get('MemTotal', 0), values.get('MemAvailable')
     if total <= 0 or free is None or not 0 <= free <= total:
         return None
