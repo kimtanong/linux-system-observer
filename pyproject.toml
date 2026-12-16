@@ -17,6 +17,7 @@ classifiers = ["Development Status :: 3 - Alpha", "Operating System :: POSIX :: 
 [project.urls]
 Homepage = "https://github.com/kimtanong/linux-system-observer"
 Issues = "https://github.com/kimtanong/linux-system-observer/issues"
+Documentation = "https://github.com/kimtanong/linux-system-observer#readme"
 
 [project.scripts]
 linux-system-observe = "linux_system_observer.core:main"
